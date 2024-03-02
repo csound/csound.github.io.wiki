@@ -1,9 +1,8 @@
-# Proposed structure of the new site
+# Structure of the new site
 ### Csound
-- What is Csound (a short description, and some fundamental links)
-- Contribute (what is open source, ways to contribute)
-- Website team
-### Download (only one page, more or less as it is now)
+- Short description and buttons for GET STARTED | DOWNLOAD | CONTRIBUTE 
+### Download 
+- only one page, more or less as it is now
 ### Documentation
 - Manual
 - API
@@ -24,6 +23,8 @@
 - Projects using Csound (as it is now)
 - Music (simply as link collection to websites?!?)
 - Conferences
+- Contribute (what is open source, ways to contribute)
+- Website team
 ### Links
 - Sources
 - Web IDE
