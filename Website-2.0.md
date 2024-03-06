@@ -34,3 +34,8 @@
 - Cabbage
 - CsoundQt
 - Blue
+
+# Carousel on main page links to
+- Examples
+- Vienna conference
+- Contribute
