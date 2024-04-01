@@ -1,4 +1,7 @@
-More itema from Joachim 2024/03/30
+Feedback from users after publishing 2024/04/01
++ Put an invisible navigation link on top (Jeanette)
+
+More items from Joachim 2024/03/30
 * Examples page if possible with live generation
 * Contact etc on "Website Team" page
 * Footer "Csound Community" might link to this page, too.
